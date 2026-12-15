@@ -2,19 +2,19 @@
 
 # SocksRoute
 
-**Cada programa, domínio ou rede sai pelo servidor que você escolher — sem configurar nada no programa.**
-SocksRoute é um cliente de roteamento para Windows: você cadastra seus servidores (Socks5, SSH ou HTTP), diz quais destinos saem por cada um, e liga. O resto continua saindo pela rede normal.
+**Escolha qual servidor usar para cada programa, domínio ou rede no Windows.**
+Cadastre seus servidores SOCKS5, SSH ou HTTP, escolha os destinos e ative o roteamento. O restante do tráfego continua pela conexão normal.
 
-*English version [below](#english).*
+[**Baixar v3.1.23 para Windows x64**](#baixar) · [Novidades](#novidades-da-v3123) · [English](#socksroute-english)
 
-> ⚠️ **Aviso:** aos finais de semana (sábado e domingo) qualquer acesso fica fechado.
+> ⚠️ **Aviso:** aos finais de semana (sábado e domingo) o acesso aos canais de atualização pode ficar fechado.
 
 ## O que ele faz
 
 | | |
 |---|---|
 | **Regras por destino** | Domínios, `*.domínios`, IPs e redes inteiras, cada um pela saída escolhida. Vale a primeira regra que combina. |
-| **Vários servidores** | Socks5, SSH e HTTP, mais as saídas locais da máquina. Modo Automático (pelas regras) ou um servidor só. |
+| **Vários servidores** | SOCKS5, SSH e HTTP, mais as saídas locais da máquina. Modo Automático (pelas regras) ou um servidor só. |
 | **Por programa** | Um servidor pode valer só para os programas que você indicar. |
 | **TCP e UDP** | Com opção de bloquear QUIC para que o navegador use o caminho certo. |
 | **DNS** | Resolvido pelo servidor, pelo computador ou com nomes fixos, como no arquivo hosts. |
@@ -23,7 +23,7 @@ SocksRoute é um cliente de roteamento para Windows: você cadastra seus servido
 | **Menu ao lado do relógio** | Liga, desliga e troca de servidor sem abrir a janela; a cor na frente do servidor mostra o estado. |
 | **Credenciais protegidas** | Usuário e senha guardados uma vez, protegidos, e escolhidos nos servidores. |
 | **Backup** | Importa e exporta servidores, credenciais e regras, com ou sem as senhas. |
-| **Do seu jeito** | Tema claro, escuro ou igual ao Windows, seis cores de destaque, português e inglês. |
+| **Do seu jeito** | Tema claro, escuro ou igual ao Windows, cores de destaque, português e inglês. |
 | **Atualização em um clique** | O app procura versões novas em segundo plano. Você escolhe quando instalar. |
 
 ## Telas
@@ -63,6 +63,8 @@ Cada destino com a sua saída. Cole várias de uma vez, com prévia antes de gra
 
 - [SocksRoute v3.1.23 — portátil (.zip)](https://github.com/Dorflex-DD/SocksRoute-atualizacoes/releases/download/v3.1.23/SocksRoute_v3.1.23_executavel_sem-runtime.zip)
 
+Extraia o ZIP em uma pasta vazia e abra `socksroute.exe`. Se já usa o app, prefira atualizar por **Configurações → Atualizações**.
+
 **Precisa estar instalado:** [.NET 11 Desktop Runtime (x64)](https://dotnet.microsoft.com/download/dotnet/11.0) · Windows 10 ou 11, 64 bits.
 
 ## Licença
@@ -78,22 +80,22 @@ Os Termos de Uso completos e as licenças das bibliotecas de terceiros vão dent
 <a name="english"></a>
 # SocksRoute (English)
 
-**Each program, domain or network goes out through the server you choose — with nothing to configure in the program.**
-SocksRoute is a routing client for Windows: add your servers (Socks5, SSH or HTTP), say which destinations go through each one, and turn it on. Everything else keeps using the normal network.
+**Choose which server each Windows app, domain or network uses.**
+SocksRoute is a routing client for Windows: add your SOCKS5, SSH or HTTP servers, choose which destinations use each server and enable routing. Other traffic stays on your usual connection.
 
-> ⚠️ **Notice:** on weekends (Saturday and Sunday) all access is closed.
+> ⚠️ **Notice:** Update channels may be closed on weekends.
 
 ## Features
 
 - **Rules by destination** — domains, `*.domains`, IPs and whole networks, each through the chosen exit; the first matching rule wins.
-- **Several servers** — Socks5, SSH and HTTP, plus the machine's local exits; Automatic mode (by rules) or a single server.
+- **Several servers** — SOCKS5, SSH and HTTP, plus the machine's local exits; Automatic mode (by rules) or a single server.
 - **Per program** — a server can apply only to the programs you name.
 - **TCP and UDP** — with an option to block QUIC.
 - **DNS** — resolved by the server, by the computer, or with fixed names as in the hosts file.
 - **Live connections** — what is going through now, where it went out and what failed, with a log.
 - **Test destination** — type a domain or IP and see where it would go out with the current rules.
 - **Tray menu** — turn on or off and switch server without opening the window; a colored dot shows each server's state.
-- **Protected credentials**, **backup** (import/export, with or without passwords), light/dark themes, six accent colors, Portuguese and English, and **one-click updates**.
+- **Protected credentials**, **backup** (import/export, with or without passwords), light/dark themes, accent colors, Portuguese and English, and **one-click updates**.
 
 The screenshots above are in Portuguese and use fictitious data; the app also runs in English.
 
@@ -102,6 +104,8 @@ The screenshots above are in Portuguese and use fictitious data; the app also ru
 ## Download
 
 - [SocksRoute v3.1.23 — portable (.zip)](https://github.com/Dorflex-DD/SocksRoute-atualizacoes/releases/download/v3.1.23/SocksRoute_v3.1.23_executavel_sem-runtime.zip)
+
+Extract the ZIP into an empty folder and open `socksroute.exe`.
 
 **Required:** [.NET 11 Desktop Runtime (x64)](https://dotnet.microsoft.com/download/dotnet/11.0) · Windows 10 or 11, 64-bit.
 
