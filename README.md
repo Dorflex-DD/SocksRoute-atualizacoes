@@ -5,7 +5,7 @@
 **Escolha qual servidor usar para cada programa, domínio ou rede no Windows.**
 Cadastre seus servidores SOCKS5, SSH ou HTTP, escolha os destinos e ative o roteamento. O restante do tráfego continua pela conexão normal.
 
-[**Baixar v3.1.23 para Windows x64**](#baixar) · [Novidades](#novidades-da-v3123) · [English](#socksroute-english)
+[**Baixar v3.1.23 para Windows x64**](https://github.com/Dorflex-DD/SocksRoute-atualizacoes/releases/download/v3.1.23/SocksRoute_v3.1.23_executavel_sem-runtime.zip) · [Novidades](#novidades-da-v3123) · [English](#socksroute-english)
 
 > ⚠️ **Aviso:** aos finais de semana (sábado e domingo) o acesso aos canais de atualização pode ficar fechado.
 
@@ -55,8 +55,8 @@ Cada destino com a sua saída. Cole várias de uma vez, com prévia antes de gra
 
 ## Novidades da v3.1.23
 
-- A busca por novas versões roda em segundo plano. Para atualizar, abra **Configurações → Atualizações** e clique uma vez em **Baixar e instalar**.
-- O SocksRoute reinicia e confere a versão do serviço desta instalação. Se o serviço ainda estiver na versão antiga, o app solicita o reinício dele.
+- A busca por novas versões roda em segundo plano. Em **Configurações → Atualizações**, clique em **Verificar atualização**. Se houver uma versão nova, clique uma vez em **Baixar e instalar**.
+- Ao reabrir, o SocksRoute confere a versão do serviço desta instalação. Se o serviço ainda estiver na versão anterior, o app pede que ele reinicie.
 - Quem está na v3.1.22 ou em uma versão anterior ainda pode ver a confirmação antiga ao instalar esta versão.
 
 ## Baixar
@@ -66,6 +66,8 @@ Cada destino com a sua saída. Cole várias de uma vez, com prévia antes de gra
 Extraia o ZIP em uma pasta vazia e abra `socksroute.exe`. Se já usa o app, prefira atualizar por **Configurações → Atualizações**.
 
 **Precisa estar instalado:** [.NET 11 Desktop Runtime (x64)](https://dotnet.microsoft.com/download/dotnet/11.0) · Windows 10 ou 11, 64 bits.
+
+**Arquivos da v3.1.23** · [GitHub](https://github.com/Dorflex-DD/SocksRoute-releases/releases/tag/v3.1.23) · [GitLab](https://gitlab.com/fabioffg/SocksRoute/-/releases/v3.1.23) · [SHA-256](https://github.com/Dorflex-DD/SocksRoute-atualizacoes/releases/download/v3.1.23/SHA256.txt) · [Assinatura](https://github.com/Dorflex-DD/SocksRoute-atualizacoes/releases/download/v3.1.23/SHA256.txt.sig) · [Histórico](https://github.com/Dorflex-DD/SocksRoute-atualizacoes/releases/download/v3.1.23/CHANGELOG.txt)
 
 ## Licença
 
@@ -99,7 +101,7 @@ SocksRoute is a routing client for Windows: add your SOCKS5, SSH or HTTP servers
 
 The screenshots above are in Portuguese and use fictitious data; the app also runs in English.
 
-**New in 3.1.23** — SocksRoute checks for updates in the background. Open **Settings → Updates** and click **Download and install** once. After restarting, SocksRoute checks its service version and requests a restart if the service is still running the older version. When upgrading from v3.1.22 or earlier, you may still see the previous confirmation prompt.
+**New in 3.1.23** — SocksRoute checks for updates in the background. Check for updates under **Settings → Updates**. When a new version is available, click **Download and install** once. After restarting, SocksRoute checks its service version and requests a restart if the service is still running the older version. When upgrading from v3.1.22 or earlier, you may still see the previous confirmation prompt.
 
 ## Download
 
@@ -108,6 +110,8 @@ The screenshots above are in Portuguese and use fictitious data; the app also ru
 Extract the ZIP into an empty folder and open `socksroute.exe`.
 
 **Required:** [.NET 11 Desktop Runtime (x64)](https://dotnet.microsoft.com/download/dotnet/11.0) · Windows 10 or 11, 64-bit.
+
+**Release files** · [GitHub](https://github.com/Dorflex-DD/SocksRoute-releases/releases/tag/v3.1.23) · [GitLab](https://gitlab.com/fabioffg/SocksRoute/-/releases/v3.1.23) · [SHA-256](https://github.com/Dorflex-DD/SocksRoute-atualizacoes/releases/download/v3.1.23/SHA256.txt) · [Signature](https://github.com/Dorflex-DD/SocksRoute-atualizacoes/releases/download/v3.1.23/SHA256.txt.sig)
 
 ## License
 
